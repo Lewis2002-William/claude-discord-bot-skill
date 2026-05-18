@@ -1,0 +1,9 @@
+.DS_Store
+*.log
+*.pid
+.env
+channels/
+node_modules/
+dist/
+tmp/
+*.tar.gz
